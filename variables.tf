@@ -86,7 +86,7 @@ EOT
         contains(["Asia Pacific", "Australia", "Europe", "Global", "United States"], v.data_residency_location)
       )
     ])
-    error_message = "must be one of: Asia Pacific, Australia, Europe, Global, United States"
+    error_message = "must be one of: \"Asia Pacific\", \"Australia\", \"Europe\", \"Global\", \"United States\""
   }
   validation {
     condition = alltrue([
@@ -102,7 +102,7 @@ EOT
         contains(["PremiumP1", "PremiumP2"], v.sku_name)
       )
     ])
-    error_message = "must be one of: PremiumP1, PremiumP2"
+    error_message = "must be one of: \"PremiumP1\", \"PremiumP2\""
   }
   validation {
     condition = alltrue([
